@@ -42,10 +42,11 @@ pyinstaller --onefile --noconsole --name Dizgin-Engin-ARSLAN --icon assets/image
 ## Proje yapısı
 ```text
 dizgin-python/
-├── Dizgin-Engin-ARSLAN.py   Uygulamanın tamamı
-├── README.md                Proje tanıtımı
-├── LICENSE.md               MIT lisansı
+├── Arayuzler                Projenin arayüz görsellerinin bulunduğu klasör
 └── assets/image/            README görselleri ve exe ikonu
+├── Dizgin-Engin-ARSLAN.py   Geliştiriciler için projenin kaynak kodları
+├── LICENSE.md               MIT lisansı
+├── README.md                Proje tanıtımı
 ```
 
 ## Sorumluluk reddi
