@@ -1,4 +1,3 @@
-<div align="center">
 
 <p align="center"><img src="assets/image/banner.svg" alt="Dizgin: toplu dosya adlandırma" width="100%"></p>
 
@@ -64,5 +63,3 @@ Dizgin “olduğu gibi” sunulur ve hiçbir garanti verilmez. Dosyalarınızı 
   <a href="https://www.youtube.com/@ramkafe" title="YouTube"><img src="assets/image/icon-youtube.svg" alt="YouTube" width="32" height="32"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/engin-arslan-49e04/" title="LinkedIn"><img src="assets/image/icon-linkedin.svg" alt="LinkedIn" width="32" height="32"></a>&nbsp;&nbsp;
 </p>
-
-</div>
