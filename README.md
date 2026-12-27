@@ -1,11 +1,23 @@
+<div align="center">
+
 <p align="center"><img src="assets/image/banner.svg" alt="Dizgin: toplu dosya adlandırma" width="100%"></p>
 
 **Dizgin**, dosyalarınızın adlarını bilgisayarınızda, toplu olarak değiştiren ücretsiz bir masaüstü uygulamasıdır. Üyelik ve sunucu gerektirmez; dosyalarınız cihazınızdan çıkmaz.
 
 <p align="center"><img src="assets/image/steps.svg" alt="Üç adım: seç, kuralı belirle, bitir" width="100%"></p>
 
+## İndir ve kullan
+Python kurmadan kullanmak için [**Dizgin’in son sürümünü indirin**](https://github.com/EnginArslan49/dizgin-python/releases/tag/dizgin), ardından indirdiğiniz EXE dosyasına çift tıklayın.
+
+Windows SmartScreen uyarısı çıkarsa dosyayı yalnızca bu sayfadan indirdiğinizden emin olun.
+
+## Arayüz
+<a href="https://github.com/EnginArslan49/dizgin-python/blob/master/arayuzler/003-D%C3%BCzenleme%20Ekran%C4%B1.png">
+  <img src="https://github.com/EnginArslan49/dizgin-python/blob/master/arayuzler/003-D%C3%BCzenleme%20Ekran%C4%B1.png?raw=true" alt="Dizgin düzenleme ekranı" width="90%">
+</a>
+
 ## Web (HTML) sürümü
-Dizgin’in tarayıcıda çalışan sürümü: [github.com/EnginArslan49/dizgin-html](https://github.com/EnginArslan49/dizgin-html)
+[Web (HTML) sürümünü inceleyin](https://github.com/EnginArslan49/dizgin-html)
 
 ## Özellikler
 - Yeni ad, önek, sonek, bul/değiştir, numara, tarih, harf biçimi, Türkçe karakter temizleme, uzantı
@@ -52,3 +64,5 @@ Dizgin “olduğu gibi” sunulur ve hiçbir garanti verilmez. Dosyalarınızı 
   <a href="https://www.youtube.com/@ramkafe" title="YouTube"><img src="assets/image/icon-youtube.svg" alt="YouTube" width="32" height="32"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/engin-arslan-49e04/" title="LinkedIn"><img src="assets/image/icon-linkedin.svg" alt="LinkedIn" width="32" height="32"></a>&nbsp;&nbsp;
 </p>
+
+</div>
